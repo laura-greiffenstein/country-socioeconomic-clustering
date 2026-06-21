@@ -1,0 +1,5 @@
+Method,Selected parameters,Silhouette,Davies-Bouldin,Cluster structure,Parameter selection complexity,Result interpretation,Main analytical use
+K-Means,k = 4,0.296,1.053,4 clusters; one small cluster with 3 countries,Medium,Good and interpretable,Segment countries into multiple socioeconomic profiles
+Agglomerative Clustering,"linkage = ward, k = 2",0.3153,1.3273,2 broad clusters: 133 and 34 countries,Medium-high,Good but broad,Separate countries into two broad socioeconomic groups
+DBSCAN,"eps = 1.4, min_samples = 6",0.2154,2.5568,2 clusters and 41 countries classified as noise,High,Limited for full segmentation,Detect atypical countries or difficult-to-group observations
+Spectral Clustering,k = 3,0.284,1.1831,"3 clusters: 43, 100, and 24 countries",Medium,Good and interpretable,Create a balanced three-group segmentation
